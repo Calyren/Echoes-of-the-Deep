@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "echoes_of_the_deep:block/trapped_small_vase"
+    },
+    "facing=south": {
+      "model": "echoes_of_the_deep:block/trapped_small_vase",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "echoes_of_the_deep:block/trapped_small_vase",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "echoes_of_the_deep:block/trapped_small_vase",
+      "y": 90
+    }
+  }
+}

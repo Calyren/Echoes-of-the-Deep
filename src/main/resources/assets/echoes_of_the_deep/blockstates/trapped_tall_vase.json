@@ -1,0 +1,43 @@
+{
+  "variants": {
+    "facing=north,part=lower": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=south,part=lower": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=west,part=lower": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=east,part=lower": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=north,part=middle": {
+      "model": "echoes_of_the_deep:block/trapped_tall_vase"
+    },
+    "facing=south,part=middle": {
+      "model": "echoes_of_the_deep:block/trapped_tall_vase",
+      "y": 180
+    },
+    "facing=west,part=middle": {
+      "model": "echoes_of_the_deep:block/trapped_tall_vase",
+      "y": 270
+    },
+    "facing=east,part=middle": {
+      "model": "echoes_of_the_deep:block/trapped_tall_vase",
+      "y": 90
+    },
+    "facing=north,part=upper": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=south,part=upper": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=west,part=upper": {
+      "model": "echoes_of_the_deep:block/empty"
+    },
+    "facing=east,part=upper": {
+      "model": "echoes_of_the_deep:block/empty"
+    }
+  }
+}

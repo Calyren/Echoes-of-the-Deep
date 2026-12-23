@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "echoes_of_the_deep:ancient_vase_shards"
+  },
+  "result": {
+    "id": "echoes_of_the_deep:big_vase",
+    "count": 1
+  }
+}

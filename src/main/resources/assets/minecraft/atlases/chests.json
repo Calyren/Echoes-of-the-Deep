@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "echoes_of_the_deep:entity/chest/deepslate" },
+    { "type": "minecraft:single", "resource": "echoes_of_the_deep:entity/chest/deepslate_left" },
+    { "type": "minecraft:single", "resource": "echoes_of_the_deep:entity/chest/deepslate_right" }
+  ]
+}

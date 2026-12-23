@@ -1,0 +1,23 @@
+{
+  "block.echoes_of_the_deep.trapped_small_vase": "Trapped Small Ancient Vase",
+  "block.echoes_of_the_deep.trapped_big_vase": "Trapped Big Ancient Vase",
+  "block.echoes_of_the_deep.trapped_tall_vase": "Trapped Tall Ancient Vase",
+  "block.echoes_of_the_deep.small_vase": "Small Ancient Vase",
+  "block.echoes_of_the_deep.big_vase": "Big Ancient Vase",
+  "block.echoes_of_the_deep.tall_vase": "Tall Ancient Vase",
+  "item.echoes_of_the_deep.ancient_vase_shards": "Ancient Vase Shards",
+  "subtitles.echoes_of_the_deep.vase_break": "Ancient Vase shatters",
+  "subtitles.echoes_of_the_deep.vase_step": "Footsteps",
+  "block.echoes_of_the_deep.deepslate_chest": "Deepslate Chest",
+  "container.echoes_of_the_deep.deepslate_chest": "Deepslate Chest",
+  "subtitles.echoes_of_the_deep.deepslate_chest_open": "Deepslate Chest opens",
+  "subtitles.echoes_of_the_deep.deepslate_chest_close": "Deepslate Chest closes",
+  "container.echoes_of_the_deep.deepslate_chest_double": "Double Deepslate Chest",
+  "item.echoes_of_the_deep.chest_lock": "Chest Lock",
+  "message.echoes_of_the_deep.chest_locked": "Chest locked",
+  "message.echoes_of_the_deep.chest_locked_password": "Chest locked with a password",
+  "message.echoes_of_the_deep.chest_is_locked": "This chest is locked",
+  "message.echoes_of_the_deep.pick_cooldown": "Your pickaxe is on cooldown",
+  "message.echoes_of_the_deep.lockpick_failed": "You failed to pick the lock!",
+  "message.echoes_of_the_deep.lock_picked": "Lock picked!"
+}

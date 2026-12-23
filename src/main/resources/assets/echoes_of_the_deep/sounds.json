@@ -1,0 +1,35 @@
+{
+  "vase_block_break": {
+    "subtitle": "subtitles.echoes_of_the_deep.vase_break",
+    "sounds": [
+      "echoes_of_the_deep:block/vase/break1",
+      "echoes_of_the_deep:block/vase/break2",
+      "echoes_of_the_deep:block/vase/break3",
+      "echoes_of_the_deep:block/vase/break4"
+    ]
+  },
+  "vase_block_step": {
+    "subtitle": "subtitles.echoes_of_the_deep.vase_step",
+    "sounds": [
+      "echoes_of_the_deep:block/vase/step1",
+      "echoes_of_the_deep:block/vase/step2",
+      "echoes_of_the_deep:block/vase/step3",
+      "echoes_of_the_deep:block/vase/step4",
+      "echoes_of_the_deep:block/vase/step5"
+    ]
+  },
+  "deepslate_chest_open": {
+    "subtitle": "subtitles.echoes_of_the_deep.deepslate_chest_open",
+    "sounds": [
+      "echoes_of_the_deep:block/chest/open"
+    ]
+  },
+  "deepslate_chest_close": {
+    "subtitle": "subtitles.echoes_of_the_deep.deepslate_chest_close",
+    "sounds": [
+      "echoes_of_the_deep:block/chest/close1",
+      "echoes_of_the_deep:block/chest/close2",
+      "echoes_of_the_deep:block/chest/close3"
+    ]
+  }
+}
